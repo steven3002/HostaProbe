@@ -1,0 +1,42 @@
+[
+  {
+    "public_key": "ed25519:72b5cd15dc3dfbd2ecbb6e42b2ab6825dfa248f22ad9f44927b23cf4cf42525f",
+    "net_address": "135.181.205.150:9982",
+    "status": "risky",
+    "reason_code": "CONNECTION_REJECTED",
+    "latency_ms": 218,
+    "accepting_contracts": false
+  },
+  {
+    "public_key": "ed25519:b09cd09cb571b6938a1cf3712530c8ba2a72ab0122e20516fcdeae72d007c699",
+    "net_address": "65.108.199.231:9982",
+    "status": "risky",
+    "reason_code": "CONNECTION_REJECTED",
+    "latency_ms": 227,
+    "accepting_contracts": false
+  },
+  {
+    "public_key": "ed25519:bd37722746f3ddc9e7a9cfa2ca142e05391e4854f3b7ce2b89667f5ea5584eb6",
+    "net_address": "sia.lindeboom.me:9984",
+    "status": "risky",
+    "reason_code": "HANDSHAKE_FAILED",
+    "latency_ms": 411,
+    "accepting_contracts": false
+  },
+  {
+    "public_key": "ed25519:db52da695123d24268e0d4734563dd0bbbb4901f496ed864f1d4400cf2b60ab0",
+    "net_address": "sia.tutemwesi.com:9984",
+    "status": "risky",
+    "reason_code": "CONNECTION_REJECTED",
+    "latency_ms": 411,
+    "accepting_contracts": false
+  },
+  {
+    "public_key": "ed25519:326c9ab1b54a3233ba17f0b5d985a7090875b2b2b1ebcc4b827eeb22f995a981",
+    "net_address": "51.158.108.244:9982",
+    "status": "unreachable",
+    "reason_code": "TIMEOUT",
+    "latency_ms": 218,
+    "accepting_contracts": false
+  }
+]

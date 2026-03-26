@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HostProbe Scan Report</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; padding: 2rem; color: #333; background-color: #f9fafb; }
+        h1 { color: #111827; margin-bottom: 0.5rem; }
+        p { color: #6b7280; margin-top: 0; margin-bottom: 2rem; }
+        table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; }
+        th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+        th { background-color: #f3f4f6; font-weight: 600; color: #4b5563; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; }
+        .badge { padding: 4px 12px; border-radius: 9999px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
+        .usable { background-color: #d1fae5; color: #065f46; border: 1px solid #a7f3d0; }
+        .risky { background-color: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+        .unreachable { background-color: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+        .pubkey { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.85em; color: #6b7280; }
+    </style>
+</head>
+<body>
+    <h1>HostProbe Scan Report</h1>
+    <p>Local vantage point scan results.</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Status</th>
+                <th>Net Address</th>
+                <th>Reason Code</th>
+                <th>Latency</th>
+                <th>Accepting Contracts</th>
+                <th>Version</th>
+                <th>Public Key</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+            <tr>
+                <td><span class="badge unreachable">unreachable</span></td>
+                <td>142.132.140.23:9982</td>
+                <td><strong>TIMEOUT</strong></td>
+                <td>268ms</td>
+                <td>No</td>
+                <td>-</td>
+                <td class="pubkey">ed25519:35edbb7773db61a4fb4ec2ad44a30e87da6a68f0a8c20af054cb1855e4bf59c3</td>
+            </tr>
+            
+            <tr>
+                <td><span class="badge risky">risky</span></td>
+                <td>95.217.155.101:9982</td>
+                <td><strong>CONNECTION_REJECTED</strong></td>
+                <td>183ms</td>
+                <td>No</td>
+                <td>-</td>
+                <td class="pubkey">ed25519:6c2ec3e5f22e7de14594c7942ee4edfcbf2ab3dcbd45ec000cfcf57ec662657e</td>
+            </tr>
+            
+            <tr>
+                <td><span class="badge risky">risky</span></td>
+                <td>65.21.122.213:9982</td>
+                <td><strong>CONNECTION_REJECTED</strong></td>
+                <td>180ms</td>
+                <td>No</td>
+                <td>-</td>
+                <td class="pubkey">ed25519:a12bd1bdab6373b5a932ce68bf03038ce0b0931d87e2b1f0dcd950b7ca4b2e88</td>
+            </tr>
+            
+            <tr>
+                <td><span class="badge unreachable">unreachable</span></td>
+                <td>88.198.13.208:9982</td>
+                <td><strong>TIMEOUT</strong></td>
+                <td>186ms</td>
+                <td>No</td>
+                <td>-</td>
+                <td class="pubkey">ed25519:4a65c404da6e30eb2c3bd77b212f45cc355b2d715978c772cc4a3ea3ec41f4ba</td>
+            </tr>
+            
+            <tr>
+                <td><span class="badge unreachable">unreachable</span></td>
+                <td>157.90.203.201:9982</td>
+                <td><strong>TIMEOUT</strong></td>
+                <td>409ms</td>
+                <td>No</td>
+                <td>-</td>
+                <td class="pubkey">ed25519:7894a4fc9213ef2cecb10c14c4da63f73da07d3fc4b4df9d1b06c075f10b809a</td>
+            </tr>
+            
+        </tbody>
+    </table>
+</body>
+</html>
