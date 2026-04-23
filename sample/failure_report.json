@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-04-22T23:36:07Z",
+  "timestamp": "2026-04-23T00:10:27Z",
   "indexer_url": "http://localhost:9982",
   "status": "FAIL",
   "failed_step": "auth_connect",
-  "reason": "Failed to initialize SDK with App Key: failed to check app auth: failed to check app auth: Get \"http://localhost:9982/auth/check?sc=O2onvM62pC1io6jQKm8Nc2UyFXcd4kOmOsBIoYtZ2ik%3D\u0026ss=N0FRW9dhsX01uhYRI-Uppbh0ibj2IdKDlnGe2k67x7SYdF_QSPxE0d1GqMcJNWi3HWYjIqeBFdzRcr__c9BdDw%3D%3D\u0026sv=1776901567\": dial tcp 127.0.0.1:9982: connect: connection refused",
+  "reason": "Failed to initialize SDK with App Key: app key is not authorized",
   "diagnostics_recommended": "true"
 }
